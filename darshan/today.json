@@ -4,6 +4,22 @@
  "credit": "Hare Krishna Mandir, Ahmedabad",
  "albums": [
   {
+   "date": "2026-12-25",
+   "title": "Darshan · Fri, 25 Dec 2026",
+   "url": "https://harekrishnamandir.org/gallery/2026-12-25-darshan",
+   "photos": [
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/1bbf93ad-fc73-4628-9702-e5f7cdbfc817.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/59602d7f-4090-48e7-a552-9c12317be6fe.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/ada11f39-6cbf-41fe-b637-64c232aff96e.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/a55eaf5a-4939-4e25-b381-25c9a655fd89.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/4aee5633-5b76-4d12-8366-ebc51aefd39d.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/4689879f-fdc5-4cf4-9508-5e2caa6b660d.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/ff1bbf7f-2d8a-485f-bb79-5b8a5f4531d8.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/a0750f21-d652-4fec-83ac-d57204a06d28.jpg",
+    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/9c7dcb33-3e30-454a-9d9c-a60fe9ddc7e1.jpg"
+   ]
+  },
+  {
    "date": "2026-12-24",
    "title": "Darshan · Thu, 24 Dec 2026",
    "url": "https://harekrishnamandir.org/gallery/2026-12-24-darshan",
@@ -106,21 +122,7 @@
     "https://api.harekrishnamandir.org/uploads/gallery/2026/12/adc6df84-56b6-47f0-a510-c02f7ef2f3ec.jpg",
     "https://api.harekrishnamandir.org/uploads/gallery/2026/12/c42a418d-facc-458f-a316-8d19f4712fa2.jpg"
    ]
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Darshan · Fri, 18 Dec 2026",
-   "url": "https://harekrishnamandir.org/gallery/2026-12-18-darshan",
-   "photos": [
-    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/8669da87-97b3-4917-8bd1-faca830253fd.jpg",
-    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/80586692-7c90-41bd-9bfa-05392264bbd0.jpg",
-    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/7889f580-b6d2-4476-a3b1-a4b6725d269a.jpg",
-    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/e012341a-d9aa-4314-9dc1-5c78aacf27db.jpg",
-    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/ea66f8a3-e3d5-4b3b-8b3c-b147d61d771c.jpg",
-    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/c5b1317c-f2d0-4757-9a25-252acfc3773c.jpg",
-    "https://api.harekrishnamandir.org/uploads/gallery/2026/12/b3ad030a-038e-4bcd-8369-d384b19ad627.jpg"
-   ]
   }
  ],
- "updatedAt": "2026-12-24T05:54:23Z"
+ "updatedAt": "2026-12-25T13:32:51Z"
 }
